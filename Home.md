@@ -1,4 +1,3 @@
-
 # Overview
 
 _Mail Filter_ is a Mail Transport Agent (MTA) framework. The main goal is to implement a protection system against unsolicited or potentially harmful e-mail. However, its modular architecture makes _Mail Filter_ suitable for a wide variety of applications that involve SMTP.
@@ -7,7 +6,15 @@ _Mail Filter_ is a Mail Transport Agent (MTA) framework. The main goal is to imp
 
 _Mail Filter_ was designed to act primarily as a gateway between the Internet and a real mail server. The basic idea is to protect the mail server and also offload cpu-intensive tasks such as virus scanning. However, this gateway setup is not hardcoded inside the engine. Instead it's just a module that can be easily disabled.
 
+<center>
+[[mailfilter-arch.png]]
+</center>
+
 # Most Common Setup
+
+<center>
+[[mailfilter-net.png]]
+</center>
 
 # Features
 
